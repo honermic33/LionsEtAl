@@ -3,12 +3,35 @@
     <title>Lions et al.</title>
     <link href="https://lionsetal.com/feed.xml" rel="self" />
     <link href="https://lionsetal.com" />
-    <updated>2026-11-26T10:10:57-05:00</updated>
+    <updated>2026-12-06T11:31:59-05:00</updated>
     <author>
         <name>Michael G. Honer</name>
     </author>
     <id>https://lionsetal.com</id>
 
+    <entry>
+        <title>Gotta Do It</title>
+        <author>
+            <name>Michael G. Honer</name>
+        </author>
+        <link href="https://lionsetal.com/gotta-do-it.html"/>
+        <id>https://lionsetal.com/gotta-do-it.html</id>
+
+        <updated>2026-12-06T11:31:59-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    <figure class="post__image"><img loading="lazy"  src="https://lionsetal.com/media/posts/19/LionsEtAl_Post16.jpg" alt="" width="2880" height="2888"></figure>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <figure class="post__image"><img loading="lazy"  src="https://lionsetal.com/media/posts/19/LionsEtAl_Post16.jpg" alt="" width="2880" height="2888"></figure>
+
+<p> </p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Happy T-Bird!</title>
         <author>
@@ -211,29 +234,6 @@
         <content type="html">
             <![CDATA[
                 <figure class="post__image"><img loading="lazy"  src="https://lionsetal.com/media/posts/10/LionsEtAl_Post7.jpg" alt="" width="3024" height="4032"></figure>
-
-<p> </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Bouncing Back</title>
-        <author>
-            <name>Michael G. Honer</name>
-        </author>
-        <link href="https://lionsetal.com/bouncing-back.html"/>
-        <id>https://lionsetal.com/bouncing-back.html</id>
-
-        <updated>2026-09-25T18:55:42-04:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    <figure class="post__image"><img  src="https://lionsetal.com/media/posts/9/LionsEtAl_Post6.1.jpg" alt="" width="3024" height="4032"></figure><figure class="post__image"><img loading="lazy"  src="https://lionsetal.com/media/posts/9/LionsEtAl_Post6.2.jpg" alt="" width="3024" height="4032"></figure>
-
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <figure class="post__image"><img  src="https://lionsetal.com/media/posts/9/LionsEtAl_Post6.1.jpg" alt="" width="3024" height="4032"></figure><figure class="post__image"><img loading="lazy"  src="https://lionsetal.com/media/posts/9/LionsEtAl_Post6.2.jpg" alt="" width="3024" height="4032"></figure>
 
 <p> </p>
             ]]>

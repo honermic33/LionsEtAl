@@ -10,6 +10,20 @@
     },
     "items": [
         {
+            "id": "https://lionsetal.com/gotta-do-it.html",
+            "url": "https://lionsetal.com/gotta-do-it.html",
+            "title": "Gotta Do It",
+            "summary": "<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://lionsetal.com/media/posts/19/LionsEtAl_Post16.jpg\" alt=\"\" width=\"2880\" height=\"2888\"></figure>\n",
+            "content_html": "<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://lionsetal.com/media/posts/19/LionsEtAl_Post16.jpg\" alt=\"\" width=\"2880\" height=\"2888\"></figure>\n\n<p> </p>",
+            "author": {
+                "name": "Michael G. Honer"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-06T11:31:59-05:00",
+            "date_modified": "2026-12-06T11:31:59-05:00"
+        },
+        {
             "id": "https://lionsetal.com/happy-t-bird.html",
             "url": "https://lionsetal.com/happy-t-bird.html",
             "title": "Happy T-Bird!",
@@ -134,20 +148,6 @@
             ],
             "date_published": "2026-10-04T08:57:47-04:00",
             "date_modified": "2026-10-04T08:57:47-04:00"
-        },
-        {
-            "id": "https://lionsetal.com/bouncing-back.html",
-            "url": "https://lionsetal.com/bouncing-back.html",
-            "title": "Bouncing Back",
-            "summary": "<figure class=\"post__image\"><img  src=\"https://lionsetal.com/media/posts/9/LionsEtAl_Post6.1.jpg\" alt=\"\" width=\"3024\" height=\"4032\"></figure><figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://lionsetal.com/media/posts/9/LionsEtAl_Post6.2.jpg\" alt=\"\" width=\"3024\" height=\"4032\"></figure>\n",
-            "content_html": "<figure class=\"post__image\"><img  src=\"https://lionsetal.com/media/posts/9/LionsEtAl_Post6.1.jpg\" alt=\"\" width=\"3024\" height=\"4032\"></figure><figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://lionsetal.com/media/posts/9/LionsEtAl_Post6.2.jpg\" alt=\"\" width=\"3024\" height=\"4032\"></figure>\n\n<p> </p>",
-            "author": {
-                "name": "Michael G. Honer"
-            },
-            "tags": [
-            ],
-            "date_published": "2026-09-25T18:55:42-04:00",
-            "date_modified": "2026-09-25T18:55:42-04:00"
         }
     ]
 }
